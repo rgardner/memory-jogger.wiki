@@ -9,3 +9,5 @@ PostgreSQL supports full text search, meaning you can run a search query against
 * A "document" would be a Saved Item title, excerpt, body, and URL
    * If needed, we can [weight](https://www.postgresql.org/docs/12/textsearch-controls.html#TEXTSEARCH-RANKING) some of these columns more than others (e.g. title and URL over body)
 * [Create an index](https://www.postgresql.org/docs/12/textsearch-tables.html#TEXTSEARCH-TABLES-INDEX) to speed up repeated queries
+
+**Note:** Memory Jogger is using [PostgreSQL 12.2](https://www.postgresql.org/docs/12/) as of [March 21, 2020](https://data.heroku.com/datastores/652d1af7-5686-4136-bfcd-c1262b41e753).
