@@ -16,6 +16,10 @@ To change them in production, update the `RUST_LOG` environment variable in Hero
 heroku config:set RUST_LOG=memory_jogger=debug
 ```
 
+# Verbose logging
+
+Memory Jogger also supports logging at `trace` level (includes potentially sensitive HTTP content) by running `memory_jogger` with `--trace`.
+
 # Guidance on log levels
 
 | Level | Notes |
