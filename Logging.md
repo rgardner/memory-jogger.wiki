@@ -7,13 +7,13 @@ Memory Jogger uses the common Rust [`log`](https://crates.io/crates/log) facade 
 To change the log levels locally, set the `RUST_LOG` variable, e.g.:
 
 ```sh
-export RUST_LOG=pc_send_digest_email=debug,pocket_cleaner=debug
+export RUST_LOG=memory_jogger=debug
 ```
 
 To change them in production, update the `RUST_LOG` environment variable in Heroku:
 
 ```sh
-heroku config:set RUST_LOG=pc_send_digest_email=debug,pocket_cleaner=debug
+heroku config:set RUST_LOG=memory_jogger=debug
 ```
 
 # Guidance on log levels
